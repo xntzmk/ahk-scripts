@@ -2,6 +2,6 @@
 
 ### module
 - shortcuts: 快捷键
-- im-select: vim 中使用，回到 normal 模式搜狗输入法自动变为英文
+- im-select: vim / Windows Terminal 中使用，回到 normal 模式（Esc）时搜狗输入法自动变为英文
 
 

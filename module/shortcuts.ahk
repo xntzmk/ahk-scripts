@@ -34,9 +34,11 @@ $!q:: Send("!{f4}")
 !+o:: Send("{Shift down}{End}{Shift up}")
 
 
-; 只在编程软件里生效:Esc 顺带把输入法切回英文
+; 只在编程软件 / Windows Terminal 里生效:Esc 顺带把输入法切回英文
 isCoding() {
-  return WinActive("ahk_exe code.exe") || WinActive("ahk_exe cursor.exe")
+  return WinActive("ahk_exe code.exe")
+      || WinActive("ahk_exe cursor.exe")
+      || WinActive("ahk_exe WindowsTerminal.exe")
 }
 
 #HotIf isCoding()
